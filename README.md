@@ -12,6 +12,10 @@ Application d'autonomie et de préparation pour le Québec, en français. Elle f
 
 Balise n'a pas encore de certificat d'éditeur : Windows et Android affichent un avertissement à l'installation.
 
+## Conditions
+
+Balise est gratuite. Tu peux l'utiliser et en donner une copie complète, sans la modifier. La vendre, l'inclure dans un produit payant ou distribuer une version modifiée est interdit sans l'accord écrit de l'auteur. [Lire les conditions](LICENSE.md).
+
 ## Ce qu'elle contient
 
 - Cartes hors ligne, trajets et repères
